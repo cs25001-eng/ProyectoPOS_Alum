@@ -83,7 +83,7 @@
             // 
             // btnNuevoCliente
             // 
-            this.btnNuevoCliente.BackColor = System.Drawing.Color.DeepSkyBlue;
+            this.btnNuevoCliente.BackColor = System.Drawing.Color.MistyRose;
             this.btnNuevoCliente.Location = new System.Drawing.Point(432, 42);
             this.btnNuevoCliente.Name = "btnNuevoCliente";
             this.btnNuevoCliente.Size = new System.Drawing.Size(112, 38);
@@ -168,7 +168,7 @@
             // 
             // btnAgregarProducto
             // 
-            this.btnAgregarProducto.BackColor = System.Drawing.Color.Lime;
+            this.btnAgregarProducto.BackColor = System.Drawing.Color.MistyRose;
             this.btnAgregarProducto.Location = new System.Drawing.Point(40, 345);
             this.btnAgregarProducto.Name = "btnAgregarProducto";
             this.btnAgregarProducto.Size = new System.Drawing.Size(386, 38);
@@ -192,7 +192,7 @@
             // 
             // btnBuscarProducto
             // 
-            this.btnBuscarProducto.BackColor = System.Drawing.Color.DeepSkyBlue;
+            this.btnBuscarProducto.BackColor = System.Drawing.Color.MistyRose;
             this.btnBuscarProducto.Location = new System.Drawing.Point(432, 42);
             this.btnBuscarProducto.Name = "btnBuscarProducto";
             this.btnBuscarProducto.Size = new System.Drawing.Size(112, 38);
@@ -224,7 +224,7 @@
             // 
             // btnLimpiarDetalle
             // 
-            this.btnLimpiarDetalle.BackColor = System.Drawing.Color.Crimson;
+            this.btnLimpiarDetalle.BackColor = System.Drawing.Color.MistyRose;
             this.btnLimpiarDetalle.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnLimpiarDetalle.Location = new System.Drawing.Point(494, 220);
             this.btnLimpiarDetalle.Name = "btnLimpiarDetalle";
@@ -236,7 +236,7 @@
             // 
             // btnQuitar
             // 
-            this.btnQuitar.BackColor = System.Drawing.Color.Orange;
+            this.btnQuitar.BackColor = System.Drawing.Color.MistyRose;
             this.btnQuitar.Font = new System.Drawing.Font("Segoe UI", 8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.btnQuitar.Location = new System.Drawing.Point(494, 96);
             this.btnQuitar.Name = "btnQuitar";
@@ -273,7 +273,7 @@
             // 
             // btnRegistrarVenta
             // 
-            this.btnRegistrarVenta.BackColor = System.Drawing.Color.DarkKhaki;
+            this.btnRegistrarVenta.BackColor = System.Drawing.Color.MistyRose;
             this.btnRegistrarVenta.Location = new System.Drawing.Point(613, 581);
             this.btnRegistrarVenta.Name = "btnRegistrarVenta";
             this.btnRegistrarVenta.Size = new System.Drawing.Size(250, 59);
@@ -284,7 +284,7 @@
             // 
             // btnCancelar
             // 
-            this.btnCancelar.BackColor = System.Drawing.Color.Crimson;
+            this.btnCancelar.BackColor = System.Drawing.Color.MistyRose;
             this.btnCancelar.Location = new System.Drawing.Point(901, 581);
             this.btnCancelar.Name = "btnCancelar";
             this.btnCancelar.Size = new System.Drawing.Size(250, 59);

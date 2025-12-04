@@ -125,7 +125,7 @@ namespace ProyectoPOS_1CA_B.CapaPresentacion
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 28F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-            this.BackColor = System.Drawing.Color.Sienna;
+            this.BackColor = System.Drawing.Color.MistyRose;
             this.ClientSize = new System.Drawing.Size(906, 405);
             this.Controls.Add(this.btnCerrar);
             this.Controls.Add(this.btnEliminar);
